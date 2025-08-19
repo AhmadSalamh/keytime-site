@@ -1,0 +1,160 @@
+.team {
+    h1 {
+        text-align: center;
+        font-size: 84px;
+        text-transform: uppercase;
+        margin-bottom: 150px;
+        color: #fff;
+        font-weight: 400;
+        letter-spacing: 4px;
+
+        @media (max-width:1600px) {
+            margin-bottom: 55px;
+        }
+
+        @media (max-width:1200px) {
+            font-size: 50px;
+        }
+    }
+
+    &__content {
+        padding-bottom: 150px;
+        margin-inline-start: 110px;
+        margin-inline-end: 10px;
+
+        @media (max-width:1400px) {
+            padding-bottom: 50px;
+        }
+
+        @media (max-width:1200px) {
+            margin-inline-start: 30px;
+        }
+    }
+
+    ul {
+        list-style: none;
+        padding-left: 0;
+
+        li {
+            margin-bottom: 84px;
+            max-width: 1500px;
+
+            h2 {
+                margin-bottom: 94px;
+                font-size: 45px;
+                color: #fff;
+                display: flex;
+                gap: 40px;
+                font-weight: 400;
+                text-transform: uppercase;
+                letter-spacing: 4px;
+
+                @media (max-width:1600px) {
+                    margin-bottom: 50px;
+                }
+
+                @media (max-width:1200px) {
+                    font-size: 30px;
+                }
+
+
+                img {}
+            }
+
+            >div {
+                display: flex;
+                flex-wrap: wrap;
+                column-gap: 32px;
+
+                @media (max-width:1600px) {}
+
+                @media (max-width:991.98px) {
+                    flex-wrap: nowrap;
+                    overflow-x: auto;
+
+                    &::-webkit-scrollbar {
+                        opacity: 0;
+                    }
+                }
+
+            }
+
+            figure {
+                background-color: #fff;
+                max-width: 266px;
+                min-width: 266px;
+                border-radius: 51px;
+                overflow: hidden;
+                position: relative;
+                display: flex;
+                align-items: end;
+                justify-content: center;
+
+                @media (max-width:991.98px) {
+                    min-width: 266px;
+
+                }
+
+
+                &:hover {
+                    figcaption {
+                        top: 0;
+                    }
+                }
+
+                img {
+                    width: 100%;
+                }
+
+                figcaption {
+                    display: flex;
+                    justify-content: center;
+                    flex-direction: column;
+                    padding-inline: 12px;
+                    top: 1000px;
+                    bottom: 0;
+                    position: absolute;
+                    background-image: url('../../../assets/images/team/Dimmed\ Black.png');
+                    background-repeat: no-repeat;
+                    background-size: cover;
+                    color: #fff;
+                    transition: all 0.5s ease-in-out;
+                    left: 0;
+                    right: 0;
+
+                    h6 {
+                        margin-bottom: 5px;
+                        font-size: 20px;
+                    }
+
+                    span {
+                        margin-bottom: 18px;
+                        position: relative;
+                        font-size: 20px;
+                        padding-bottom: 12px;
+                        display: block;
+
+                        &::after {
+                            inset-inline-start: 0;
+                            content: '';
+                            position: absolute;
+                            bottom: 0;
+                            width: 135px;
+                            height: 2px;
+                            background-color: #fff;
+                        }
+                    }
+
+                    p {
+                        font-size: 14px;
+                        margin-bottom: 5px;
+
+                        &:last-child {
+                            margin: 0;
+                        }
+                    }
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="90.51" height="90.51" viewBox="0 0 90.51 90.51">
+    <g id="Arrow1" transform="translate(-557.503 -3866)">
+        <g id="Bg" transform="translate(602.758 3866) rotate(45)" fill="none" stroke="#fff" stroke-width="3">
+            <rect width="64" height="64" rx="18" stroke="none" />
+            <rect x="1.5" y="1.5" width="61" height="61" rx="16.5" fill="none" />
+        </g>
+        <path id="Arrow"
+            d="M15.321,18l8.937-8.93a1.688,1.688,0,0,0-2.391-2.384L11.742,16.8a1.685,1.685,0,0,0-.049,2.327L21.86,29.32a1.688,1.688,0,0,0,2.391-2.384Z"
+            transform="translate(623.256 3928.813) rotate(180)" fill="#fff" />
+    </g>
+</svg>

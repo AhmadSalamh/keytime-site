@@ -1,0 +1,74 @@
+.job-opening {
+    video {
+        object-fit: fill;
+    }
+
+    h1 {
+        font-size: 80px;
+        color: #fff;
+        text-align: center;
+
+        @media (max-width:1200px) {
+            font-size: 55px;
+        }
+    }
+
+    .join-us__content {
+
+        >p {
+            font-size: 40px;
+
+            @media (max-width:1600px) {
+                font-size: 28px;
+            }
+
+            @media (max-width:1200px) {
+                font-size: 20px;
+            }
+        }
+
+        section {
+            padding: 75px;
+            border-radius: 56px;
+            background-color: #fff;
+            margin-bottom: 90px;
+
+            @media (max-width: 1200px) {
+                padding: 45px 30px;
+            }
+
+            >div {
+                @media (max-width: 767.98px) {
+                    text-align: center;
+                }
+
+                >div {
+                    @media (max-width: 767.98px) {
+                        width: 100% !important;
+                    }
+                }
+            }
+
+            span {
+                font-size: 30px;
+                font-weight: bold;
+                opacity: 50%;
+            }
+
+            h2 {
+                font-size: 45px;
+                font-weight: 400;
+
+                @media (max-width: 768px) {
+                    font-size: 30px;
+                }
+            }
+
+      
+        }
+
+        .text-danger {
+            font-weight: 600;
+        }
+    }
+}

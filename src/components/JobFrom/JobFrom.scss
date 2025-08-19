@@ -1,0 +1,134 @@
+.form {
+
+    input,
+    textarea {
+        padding-inline-start: 50px;
+        border-radius: 42px;
+        color: #13282c;
+        border-color: #707070;
+        font-size: 20px;
+        resize: none;
+
+        html:lang(ar) & {
+            text-align: right;
+        }
+
+        @media (max-width: 768px) {
+            padding-inline-start: 20px;
+        }
+
+        &::placeholder {
+            opacity: 0.4;
+            text-transform: uppercase;
+        }
+    }
+
+    .file {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        position: relative;
+        height: 83px;
+        margin: auto;
+        width: 98%;
+        border-radius: 42px;
+        background-color: #229292;
+        // border: 1px solid #13282c;
+
+        &.active {
+            small {
+                display: none;
+            }
+
+            .resume,
+            .upload {
+                display: flex;
+            }
+        }
+
+        * {
+            font-size: 20px;
+            color: #fff;
+        }
+
+        input {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            opacity: 0;
+            font-size: 0;
+            cursor: pointer;
+            z-index: 2;
+        }
+
+        .small {
+            text-transform: uppercase;
+        }
+
+        .resume,
+        .upload {
+            display: none;
+            position: absolute;
+            top: 18px;
+        }
+
+        .resume {
+            left: 0;
+            right: 0;
+            margin: auto;
+            text-align: center;
+
+            p {
+                white-space: nowrap;
+                overflow: hidden;
+                text-overflow: ellipsis;
+            }
+        }
+
+        .upload {
+            right: 29px;
+
+            html:lang(ar) & {
+                right: unset;
+                left: 29px;
+            }
+
+            p {
+                text-decoration: underline;
+            }
+
+            @media (max-width: 768px) {
+                display: none !important;
+            }
+        }
+    }
+
+    input {
+        height: 84px;
+    }
+
+    textarea {
+        padding-top: 40px;
+        height: 600px;
+    }
+
+    button {
+        height: 50px;
+        width: 170px;
+        background-color: #BA2551;
+        border-radius: 12px;
+        border: 0;
+        margin: auto;
+        font-size: 16px;
+        font-weight: bold;
+        border: 1px solid transparent;
+
+
+        &:hover {
+            border-color: #BA2551;
+            background-color: transparent;
+            color: #BA2551;
+        }
+    }
+}

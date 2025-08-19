@@ -1,0 +1,17 @@
+.roadAnimation {
+    position: absolute;
+    padding: 10px;
+    width: 100%;
+    left: 0;
+    // top: -40%;
+
+    @media (max-width:1800px) {
+        display: none;
+    }
+
+    svg {
+        html:lang(ar) & {
+            transform: scaleX(-1);
+        }
+    }
+}

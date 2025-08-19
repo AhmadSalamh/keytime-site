@@ -1,0 +1,233 @@
+.ServicesSlider {
+    margin-top: 150px;
+    padding-top: 200px;
+    padding-bottom: 100px;
+
+    @media (max-width:767.98px) {
+        margin-top: 60px;
+        padding-top: 20px;
+    }
+
+    .arrows {
+        position: relative;
+        bottom: -80px;
+
+        @media (max-width:1200px) {
+            bottom: 0;
+        }
+    }
+
+    .swiper-wrapper {
+        padding-block: 50px;
+    }
+
+    .services-title {
+        font-size: 210px;
+        color: #fff;
+        text-align: center;
+        font-weight: bold;
+        text-transform: uppercase;
+        margin: auto;
+        text-align: center;
+        letter-spacing: 20px;
+        filter: drop-shadow(5px 6px 10px #229292);
+        opacity: 40%;
+
+        @media (max-width: 1600px) {
+            font-size: 150px;
+        }
+
+        @media (max-width:1200px) {
+            font-size: 100px;
+        }
+
+        @media (max-width: 767.98px) {
+            font-size: 50px;
+        }
+
+        @media (max-width:575.98px) {
+            font-size: 30px;
+        }
+    }
+
+    .swiper-slide {
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        display: flex;
+        flex-direction: column;
+        row-gap: 5px;
+        height: 270px;
+        border-radius: 20px;
+        position: relative;
+
+        &:hover {
+            .boll {
+                opacity: 1;
+                animation-play-state: running;
+
+            }
+        }
+
+        .boll {
+            width: 20px;
+            height: 20px;
+            position: absolute;
+            top: 0;
+            left: 0;
+            animation: moveBall 4s infinite;
+            animation-play-state: paused;
+            z-index: 5;
+            opacity: 0;
+
+            svg {
+                transform: translate(-45px, -88px);
+            }
+
+
+        }
+
+        img {
+            width: 80px;
+            object-fit: contain;
+        }
+
+        p {
+            margin-block: 25px 13px;
+            font-size: 28px;
+            // opacity: 0.8;
+            padding-inline: 7px;
+            text-transform: uppercase;
+
+            html:lang(ar) & {
+                font-size: 21px;
+            }
+        }
+
+        a {
+            color: #fff;
+            text-decoration: none;
+            font-size: 13px;
+            letter-spacing: 1.56px;
+            opacity: 0.7;
+            text-transform: uppercase;
+
+        }
+    }
+
+    button {
+        img {
+            width: 72px;
+            height: 72px;
+        }
+    }
+
+
+    #slider-1 {
+        .swiper-slide {
+            box-shadow: inset 5px 5px 20px #F8EDED29, 3px 3px 20px #FFFFFF29;
+            border: 1px solid #FFFFFF;
+        }
+    }
+
+    #slider-2 {
+        .swiper-slide {
+            background: transparent linear-gradient(180deg, #B7345A 0%, #5C1A2D 100%) 0% 0% no-repeat padding-box;
+
+        }
+    }
+
+    section {
+        display: flex;
+        column-gap: 30px;
+
+        @media (max-width:1600px) {
+            column-gap: 50px;
+        }
+
+        @media (max-width:1200px) {
+            // row-gap: 0px;
+        }
+
+        h2 {
+            font-weight: 400;
+            color: #fff;
+            margin-bottom: 54px;
+            text-transform: uppercase;
+
+            @media (max-width:1200px) {
+                text-align: center !important;
+            }
+        }
+
+        &:first-of-type {
+            margin-top: 100px;
+            margin-inline-start: 300px;
+
+            @media (max-width:1600px) {
+                margin-inline-start: 120px;
+            }
+
+
+            @media (max-width:1200px) {
+                margin-inline-start: 30px;
+                margin-top: 0;
+                flex-direction: column-reverse;
+            }
+
+            @media (max-width:575.98px) {
+                margin-inline-end: 30px;
+            }
+
+        }
+
+        &:last-of-type {
+            // margin-top: 80px;
+            margin-inline-end: 300px;
+
+            @media (max-width:1600px) {
+                margin-inline-end: 120px;
+            }
+
+            @media (max-width:1200px) {
+                margin-inline-end: 30px;
+                flex-direction: column;
+            }
+
+            @media (max-width:575.98px) {
+                margin-inline-start: 30px;
+            }
+
+            h2 {
+                text-align: end;
+            }
+        }
+    }
+}
+
+@keyframes moveBall {
+    0% {
+        top: 0;
+        left: -30px;
+    }
+
+    25% {
+        top: 0;
+        left: calc(100% - 35px);
+    }
+
+    50% {
+        top: calc(100% - 1px);
+        left: calc(100% - 35px);
+    }
+
+    75% {
+        top: calc(100% - 1px);
+        left: -32px;
+    }
+
+    100% {
+        top: 0;
+        left: -32px;
+    }
+}

@@ -1,0 +1,157 @@
+.why-work {
+    html:lang(ar) & {
+        text-align: right;
+    }
+
+    .container {
+        @media (min-width: 1600px) {
+            padding-right: 230px !important;
+        }
+
+        >.row {
+            >div {
+                &:first-of-type {
+                    padding-inline-end: 30px;
+                    margin-bottom: 15px;
+
+                    h4 {
+                        font-size: 35px;
+                        font-weight: 500;
+                        color: #fff;
+                        margin-block: 30px;
+                    }
+
+                    img {
+                        padding: 10px;
+                        background-color: #fff;
+                        border-radius: 36px;
+                        height: 122px;
+
+                        @media (max-width:767.98px) {
+                            min-height: 75px;
+                        }
+
+                    }
+
+                    .Facilities {
+                        >div {
+                            background-color: #fff;
+                            display: flex;
+                            border-radius: 36px;
+                            margin-bottom: 50px;
+                            column-gap: 19px;
+                            align-items: center;
+                            min-height: 122px;
+                            padding-inline-start: 17px;
+
+                            @media (max-width:767.98px) {
+                                column-gap: 10px;
+                                min-height: 75px;
+                            }
+
+                            p {
+                                color: #000062;
+                                font-size: 23px;
+                                font-weight: 500;
+
+                                @media (max-width:767.98px) {
+                                    font-size: 16px;
+                                }
+                            }
+
+                            svg {
+                                @media (max-width:767.98px) {
+                                    &:first-of-type {
+                                        width: 50px;
+                                        height: 50px;
+
+                                    }
+                                    &:last-of-type{
+                                        height: 60px;
+                                    }
+                                }
+                                &:first-of-type{
+                                    width: 70px;
+                                  min-width: 70px;
+                                }
+                                &:last-of-type{
+                                    width: 3px;
+                                    min-width: 3px;
+                                }
+                            }
+                        }
+
+                    }
+
+                }
+
+                &:last-of-type {
+                    padding-inline-start: 150px;
+
+                    @media (max-width:1600px) {
+                        padding-inline-start: 75px;
+                    }
+
+                    @media (max-width:1200px) {
+                        margin-top: 20px;
+                        padding-inline-start: 15px;
+                    }
+
+                    img {
+                        height: 100%;
+
+                    }
+
+                    .row {
+                        row-gap: 44px;
+                    }
+                }
+            }
+        }
+
+        .global-btn {
+            margin-top: 45px;
+            // margin-inline-start: auto;
+        }
+    }
+
+
+
+    h2 {
+        font-size: 54px;
+        color: #fff;
+        width: 294px;
+        font-weight: 400;
+
+        @media (min-width: 1600px) {
+            font-size: 85px;
+            width: 400px;
+        }
+
+        @media (max-width: 1200px) {
+            width: 100%;
+            font-size: 50px;
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        @media (max-width:767.98px) {
+            font-size: 35px;
+        }
+    }
+
+    button {
+        transition: all 0.5s ease;
+        cursor: pointer;
+
+
+        img {
+            width: 72px;
+        }
+
+        &:hover {
+            opacity: 0.5;
+        }
+    }
+
+}

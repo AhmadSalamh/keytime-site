@@ -1,0 +1,448 @@
+{
+  "title": "Our Team",
+  "titleSection-one": "Management",
+  "titleSection-two": "Technical Support",
+  "titleSection-three": "Project Management",
+  "titleSection-four": "Sales Department",
+  "titleSection-five": "Marketing Department",
+  "titleSection-six": "Customer Service Department  ",
+  "titleSection-seven": "Project Department",
+  "titleSection-e": "Human Resources Management",
+
+  "techTeamMembers": [
+    {
+      "name": "AHMED SAID",
+      "position": "TECHNICAL SUPPORT ENGINEER",
+      "education": [
+        "FACULTY OF COMPUTERS AND",
+        "INFORMATION, DEPARTMENT",
+        "OF COMPUTER SCIENCE"
+      ],
+      "certAndExp": [
+        "Certificates:",
+        "CCNA",
+        "VOIP",
+        "RHCSA"
+      ]
+    },
+    {
+      "name": "JIHAD ZAKWAN AL-YASQI",
+      "position": "CRM DEVELOPER",
+      "experience": "EXPERIENCE: 3 YEARS IN PROJECT MANAGEMENT AND SOFTWARE DEVELOPMENT"
+    },
+    {
+      "name": "AL-HANOUF ABDULAZIZ AL-HUMAIDAL -YASQI",
+      "position": "IT ENGINEER",
+      "education": "BACHELOR'S DEGREE IN INFORMATION TECHNOLOGY",
+      "certAndExp": "CERTIFICATE & EXPERIENCE: IOS DEVELOPER, IT SUPPORT AT SFDA ACADEMY PROGRAM"
+    }
+  ],
+
+  "humanResources": [
+    {
+      "name": "Nady Al-Bayaie",
+      "position": "Human Resources Manager",
+      "certificate": "Certificate of Institutional Excellence CPD",
+      "courses": [
+        "Courses:",
+        "Smart Management of Human Resources",
+        "Creative Thinking and Leadership",
+        "Negotiation Skills",
+        "Project Management"
+      ]
+    }
+  ],
+
+  "callCenterTeam": [
+    {
+      "name": "Reem Mohammed Al-Osaimi",
+      "field": "Information Technology",
+      "Specialization": "Networks",
+      "certificate": "Qualification: Diploma in Network Technology"
+    },
+
+    {
+      "name": "Afnan Abdulaziz Al-Mansour",
+      "field": "Kindergarten",
+      "Specialization": "Kindergarten",
+      "certificate": "Bachelor's degree in Kindergarten Education",
+      "skills": [
+        "Building self-confidence",
+        "Dealing with hyperactive children",
+        "Training in language skills",
+        "Course in using computers for office work "
+      ]
+    },
+
+    {
+      "name": "Rehab Humaidi Al-Harbi",
+      "field": "Human Resources",
+      "Specialization": "Human Resources",
+      "certificate": "Diploma in Human Resources",
+      "skills": [
+        "Use of computers in office work"
+      ]
+    },
+
+    {
+      "name": "Tahani Al-Zahrani",
+      "field": "English Language",
+      "Specialization": "English Language",
+      "certificate": "Bachelor's degree in English Language",
+      "skills": [
+        "Google Analytics for beginners",
+        "Digital Marketing",
+        "Customer Service",
+        "Design of static and animated infographics",
+        "Design of websites and e-commerce stores",
+        "Office management",
+        "Communication skills at work",
+        "Microsoft Office"
+      ]
+    },
+
+    {
+      "name": "Tahani Fahad Al-Mutairi",
+      "field": "Information Technology - Networks ",
+      "Specialization": "Information Technology - Networks ",
+      "certificate": "Diploma in Network Technology",
+      "skills": [
+        "English language",
+        "Data entry and word processing"
+      ]
+    },
+
+    {
+      "name": "Sarah Saleh Raqi Al-Anazi",
+      "field": "",
+      "Specialization": "",
+      "certificate": "Bachelor's degree in Curriculum and Teaching Methods",
+      "skills": [
+        "Diploma in Computer Applications",
+        "Higher Diploma in Human Resources Management"
+      ]
+    },
+
+    {
+      "name": "Hussaina Ayed Al-Anazi",
+      "field": "",
+      "Specialization": "",
+      "certificate": "Bachelor's degree in Human Resources Management",
+      "skills": [
+        "Office skills",
+        "Community initiatives in crises",
+        "Human resources planning",
+        "Employee motivation"
+      ]
+    },
+
+    {
+      "name": "Noura Rashed Al-Qaideb",
+      "field": "Secondary Education",
+      "Specialization": "Secondary Education",
+      "certificate": "Secondary Education",
+      "skills": [
+        "Data entry and processing",
+        "Secretarial work",
+        "English language",
+        "Beginner in Photoshop",
+        "Human Resources Management"
+      ]
+    }
+  ],
+
+  "managmentTeam": [
+    {
+      "ahoud_name": "Ahoud Ghalib Al-Subaie",
+      "ahoud_specialization": "Call Center Supervisor",
+      "ahoud_certificate": "Diploma in Business Administration from (ITC)",
+      "ahoud_experiance_in": "Experience in:",
+      "ahoud_skills": [
+        "Supervision",
+        "Customer Service"
+      ]
+    }
+  ],
+
+  "titleName-1": "Hail Shubailat",
+  "titleName-2": "ALI AL-SHAMMARI",
+  "titleName-3": "AHMED ALGHAMDI",
+  "titleName-4": "HOSSAM HASSAN",
+  "titleName-5": "TALAL AL-JUHANI",
+  "titleName-6": "MOAMEN ISMAIL",
+  "titleName-7": "ABDULMAJEED ALHAWAWI",
+  "titleName-8": "MUHANAD KHALED",
+  "titleName-9": "MUHAMAD AL-HMIDI",
+  "titleName-10": "AHMED KAMEL",
+  "titleName-11": "MOHAMED AHMED",
+  "titleName-12": "OQAB AL-SALEM",
+  "titleName-13": "RUBA AL-OTAIBI",
+  "titleName-14": "HAJAR HAMZA",
+  "titleName-15": "HAMZA MOHAMED",
+  "titleName-16": "WEJDAN AL-MALAK",
+  "titleName-17": "MAHMOUD SAMI",
+  "titleName-18": "ABDULAZIZ AL-ANZI",
+  "titleName-19": "ABDULLAH AL-WHIMD",
+  "titleName-20": "KARIM BAHAA",
+  "titleName-21": " PAVEL ABDEL MALAK",
+  "titleName-22": "ASMAA FAWZY",
+  "titleName-23": "LEXIE DAOUD",
+  "titleName-24": "RAMA ABDEL NOUR",
+  "titleName-25": "AMINA AL-HOSARI",
+  "titleName-26": "Tahani   Al Hussein ",
+  "titleName-27": "Ali Al Shahri",
+  "titleName-28": "Ziad Al-Qahtani",
+  "titleName-29": "Faisal Al Harithi",
+  "titleName-30": "Manal   Al-Mutairi",
+  "titleName-31": "Juri Al-Asmari",
+  "titleName-32": "Modi Ibrahim Waled",
+  "titleName-33": "Alanoud Saud  Alzmanan",
+  "titleName-34": "Salma  Al-Qahtani",
+  "titleName-35": "Sheikha Al-Yami",
+  "titleName-36": "Afnan  Al-Asmari",
+  "titleName-37": "Dina Dhaher  Rashid  Al-Asmari",
+  "titleName-38": "Sarah  Al-Husseini",
+  "titleName-39": "Abdullah  Al-Shamimari",
+  "titleName-40": "Said Al Kharif",
+  "titleName-41": "Mishal Freeh  Alharbi",
+  "titleName-42": "Tahani  Al-Zahrani",
+  "titleName-43": "Nihal Shaddad Al-Mutairi",
+  "titleName-44": "Jawaher Al-Najdi",
+  "titleName-45": "Latifa Abdulaziz  Al Hussein",
+  "titleName-46": "Mona Fahd Al-Harbi",
+  "titleName-47": "Malak Al-Baqmi",
+  "titleName-48": "Amna Al-Nafi’i",
+  "titleName-49": "Maha Omar   Obaid",
+  "titleName-50": "Yara Ahmed  Al-Qadi",
+  "titleName-51": "Amisha Sahoud  Al-Mutairi",
+  "titleName-52": "Mohamed Ahmed Mohamed",
+  "titleName-53": "Ammar Kandel",
+  "titleName-54": "Demiana Magdy",
+  "titleName-55": "Mohammed Abbas",
+  "titleName-56": "Sally Dawod",
+  "titleName-57": "Majd Abdel Moneim Rabou",
+  "titleName-58": "MAZEN MOHAMED ARNOUS",
+  "titleName-59": "JUDY AHMED MOHAMMED",
+  "titleName-60": "Mohamed Khalafallah Abou El Soud",
+  "titleName-61": "Ahoud Ghalib Al-Subaie",
+
+  "jobTitle-1": "CEO",
+  "jobTitle-2": "LEGAL AFFAIRS MANAGER",
+  "jobTitle-3": "HR MANAGER",
+  "jobTitle-4": "FINANCIAL MANAGER",
+  "jobTitle-5": "Director of technical support and cybersecurity  ",
+  "jobTitle-6": "SYSTEMS ENGINEER ",
+  "jobTitle-7": "TECHNICAL Support ENGINEER",
+  "jobTitle-8": "PROJECT MANAGER",
+  "jobTitle-9": "PROJECTS COORDINATOR",
+  "jobTitle-10": "CALL CENTER SUPERVISOR ",
+  "jobTitle-11": "SALES TEAM LEADER",
+  "jobTitle-12": "SALES TEAM LEADER",
+  "jobTitle-13": "ACCOUNT MANAGER",
+  "jobTitle-14": "WEB DEVELOPER & SEARCH ENGINE SPECIALIST",
+  "jobTitle-15": "SENIOR GRAPHIC DESIGNER AND MEDIA SPECIALIST",
+  "jobTitle-16": "GRAPHIC DESIGNER",
+  "jobTitle-17": "SOCIAL MEDIA AND CONTENT MANAGER",
+  "jobTitle-18": "Call center agent",
+  "jobTitle-19": "chief of accounts",
+  "jobTitle-20": "Software Developer",
+  "jobTitle-21": "UI/UX Designer",
+  "jobTitle-22": "Marketing strategies",
+  "jobTitle-23": "Graphic Designer & Team leader",
+  "jobTitle-24": "PROJECT MANAGER",
+  "jobTitle-25": "ACCOUNT MANAGER",
+  "jobTitle-26": "Systems Engineer",
+  "jobTitle-27": "Call Center Supervisor",
+
+  "desc-1-1": "Bachelor’s degree in  Business Administration and Economics. ",
+  "desc-1-2": "Founder and CEO of KeyTime.",
+  "desc-1-3": "Founder and CEO of Arqaam.",
+  "desc-1-4": "Certified in ISO 27001 for Information Security Management Systems",
+  "desc-1-5": "Certified in ISO 20000 for Information Technology Service Management Systems", 
+  "desc-1-6": "Certified in ISO 9001 for Quality Management Systems",
+
+  "desc-2-1": "Master's degree in Law",
+  "desc-2-2": "Certificate in the Saudi Financial Market.",
+  "desc-2-3": "Certified Investor Relations Specialist.",
+  "desc-2-4": "Licensed by the Ministry of Justice",
+
+  "desc-3-1": "Bachelor’s degree in Biology. ",
+  "desc-3-2": "7 years experience in   human resources   management.",
+  "desc-3-3": "3 years of experience supervising call centers",
+
+  "desc-4-1": "Bachelor of Commerce Department of Accounting.",
+  "desc-4-2": "12 years of experience  in the field of accounting. ",
+  "desc-4-3": "Member of the Saudi Organization for Accountants  ",
+
+  "desc-5-1": "Bachelor in Computer Engineering.",
+  "desc-5-2": "Cybersecurity certificate.",
+  "desc-5-3": "Member of the Saudi   Council of Engineers.",
+
+  "desc-6-1": "Certificate of specialization in information technology, software department.",
+  "desc-6-2": "Certificates.",
+  "desc-6-3": "ITIL,VOIP",
+
+  "desc-7-1": "Bachelor’s degree in   Computer Science.",
+  "desc-7-2": "Member of the Saudi  Council of Engineers.",
+  "desc-8-1": "Bachelor of Information  Systems.",
+  "desc-8-2": "CCNA, RHE, NSE1, NSE2, AWS, YSCT",
+  "desc-8-3": "Member of the Saudi   Council of Engineers.",
+
+  "desc-9-1": "Bachelor of Information   Systems.",
+  "desc-9-2": "Member of the Saudi  Council of Engineers.",
+
+  "desc-10-1": "Information Technology Specialization Certificate",
+  "desc-10-2": "Certificates.",
+  "desc-10-3": "ITIL,CCNA ",
+
+  "desc-11-1": "Certificate in network  technology.",
+  "desc-11-2": "Certificates.",
+  "desc-11-3": " A+, N+ ,CCNA",
+
+  "desc-12-1": "Bachelor of Laws,  specializing in Law.",
+  "desc-12-2": "Experience in supervising   customer service.",
+  "desc-13-1": "Bachelor of Languages ​​ - French.",
+  "desc-13-2": "Certificate in developing  leadership and time  management skills.",
+  "desc-14-1": "Master’s degree in Information Technology.",
+  "desc-14-2": "7 years of IT sales experience.",
+
+  "desc-15-1": "Bachelor of Information Systems.",
+  "desc-15-2": "Diploma in Project Management.",
+  "desc-15-3": "Diploma in Business Administration.",
+
+  "desc-16-1": "Doctorate specialization in DPT.",
+  "desc-16-2": "3 years of experience in   managing customer   accounts.",
+
+  "desc-17-1": "Bachelor of Commerce Department of accounting.",
+  "desc-17-2": "8 years of experience in the field of ERp.",
+
+  "desc-18-1": "Bachelor of Information  Systems.",
+  "desc-18-2": "Developing communication  and social intelligence.",
+
+  "desc-19-1": "Bachelor’s degree in media.",
+  "desc-19-2": "3 years experience  in sales. ",
+
+  "desc-20-1": "Bachelor’s degree in  Management Information Systems (MIS).",
+  "desc-20-2": "RH124 certificate.",
+
+  "desc-21-1": "Bachelor of   communications  engineering.",
+  "desc-21-2": "Certificate in maintenance work for copper lines.",
+
+  "desc-22-1": "Electronic Engineering,  Department of Engineering and Computer Science.",
+  "desc-22-2": "5 years experience as a  Wordpress developer.",
+
+  "desc-23-1": "Master’s degree in graphic design.",
+  "desc-23-2": "8 years of experience   in branding and UI/UX   design.",
+
+  "desc-24-1": "Bachelor’s degree in  Architecture.",
+  "desc-24-2": "3 years of experience  in graphic design and  branding. ",
+
+  "desc-25-1": "Bachelor’s degree in Digital Marketing.",
+  "desc-25-2": "4 years of experience   in managing social media   platforms, and content   creation.",
+
+  "desc-26-1": "Bachelor’s degree in English literature.",
+  "desc-26-2": "HR Management Diploma.",
+  "desc-26-3": "Google digital marketing  & e-commerce.",
+  "desc-27-1": "Certificate in Electrical  Power.",
+  "desc-28-1": "Bachelor's degree in French language and translation.",
+  "desc-29-1": "Restaurant Management Certificate from the University of Hamburg.",
+  "desc-29-2": " Certificate in Medical Laboratories.",
+  "desc-30-1": "Information Systems.",
+  "desc-30-2": "Courses:",
+  "desc-30-3": "Website Development",
+  "desc-30-4": "Using graphics art in electronic games",
+
+  "desc-31-1": "Information technology.",
+  "desc-31-2": "Courses in Risk  management  and  Cybersecurity. ",
+
+  "desc-32-1": "High school certificate.",
+  "desc-32-2": "Course in Modern Trends  in Human Resources.",
+
+  "desc-33-1": "Bachelor in Management  Information System.",
+  "desc-33-2": "Courses in Customer   service, Marketing and   sales, and in Cybersecurity  ",
+
+  "desc-34-1": "Bachelor’s in Social  service. ",
+  "desc-34-2": "courses in Customer  service and Computer  basics. ",
+
+  "desc-35-1": "High school certificate.",
+  "desc-35-2": "English Language course.",
+  "desc-36-1": "Programming   Technology.",
+  "desc-36-2": "E-business Management.",
+  "desc-37-1": "Bachelor’s degree in   English Language and   Literature.",
+  "desc-38-1": "Quranic studies.",
+  "desc-39-1": "Certificates in  Human Resources Tasks  and Successful   Communication Skills  ",
+  "desc-40-1": "Bachelor’s degree in  Public Relations.",
+  "desc-41-1": "Certificate in Office Administration.",
+  "desc-41-2": "Operations Supervisor.",
+  "desc-43-1": "Bachelor’s degree in English Literature.",
+  "desc-43-2": "Courses in Digital  marketing and customer service.",
+  "desc-44-1": "Bachelor in Journalism and new media.",
+  "desc-44-2": "Course in Investigative  journalism.",
+  "desc-44-3": "Professionalism in  Maintaining Customers   Relationship. ",
+
+  "desc-45-1": "Bachelor in Chemistry.",
+  "desc-45-2": "Certificate in English.",
+
+  "desc-45-3": "Course in E-marketing.",
+  "desc-46-1": "English literature.",
+  "desc-46-2": "Course in Computer  fundamentals .",
+  "desc-47-1": "Arabic Language Computer   Science Linguistic   Programming Track",
+  "desc-47-2": "Course in Introduction to PMP.",
+  "desc-48-1": "Bachelor's degree in Respiratory Therapy",
+  "desc-49-1": "High school certificate.",
+  "desc-49-2": "Course in English  Language.",
+  "desc-50-1": "General English   certificate.",
+  "desc-50-2": "CoursE in Co-Workers   Culture and Customer   service and sales.  ",
+  "desc-51-1": "Bachelor in Arabic language.",
+  "desc-51-2": "Courses in Marketing   and customer service,  Introduction to   Cybersecurity.  ",
+  "desc-52-1": "Bachelor’s degree in  English language and  translation.",
+
+  "desc-53-1": "Bachelor of Commerce (Accounting) Degrees   ",
+  "desc-53-2": " (CMA) Certified Management Accountant Certificate - Institute of Management Accountants   ",
+  "desc-53-3": "(IMA) - America 2- IFRS Certificate - International Financial Reporting Standards Certificate - Association of Certified Certified Accountants (ACCA). - Britain",
+
+  "desc-54-1": "Bachelor English Literature",
+  "desc-54-2": "Certification:",
+  "desc-54-3": "Software Development",
+
+  "desc-55-1": " Bachelor's in Computer Science",
+  "desc-55-2": "Certificates:",
+  "desc-55-3": "UI/UX Designer",
+
+  "desc-56-1": "Bachelor of Mass Communications, Department of Public Relations",
+  "desc-56-2": "Certificates:",
+  "desc-56-3": "Marketing",
+  "desc-56-4": "Digital Marketing",
+  "desc-56-5": "public relations",
+
+  "desc-57-1": "Bachelor’s Degree in design and Visual Communication",
+  "desc-57-2": "Specialist in Brand Design  and Visual Identity",
+  "desc-57-3": "Content Writer",
+  "desc-57-4": "Graphic Design",
+
+  "desc-58-1": "Bachelor of Business Administration",
+  "desc-58-2": "Project Management",
+  "desc-58-3": "ICDL Computer Command",
+  "desc-58-4": "Cybersecurity",
+
+  "desc-59-1": "Business Management Course",
+  "desc-60-2": "Fundamentals of Crowd and Event Management Course",
+  "desc-61-3": "First Aid Course",
+  "desc-62-4": "English Language Course",
+
+  "desc-63-1": "EXPERIENCE:",
+  "desc-64-2": "6 YEARS IN OPERATIONS AND",
+  "desc-65-3": "EXPERIENCE IN PROJECT MANAGEMENT",
+
+  "desc-66-1": "Diploma in Information Technology",
+  "desc-67-2": "Certificates",
+  "desc-68-3": "Customer Service",
+  "desc-69-4": "Electronic Marketing and Sales",
+  "desc-70-5": "Excel Course",
+  "desc-71-6": "Project Management",
+
+  "desc-72-1": "Bachelor of Military Sciences",
+  "desc-73-2": "Postgraduate Diploma in Computer Science",
+  "desc-74-3": "CCNA, RHCSA",
+  "desc-75-4": "Postgraduate Diploma in Computer Science - Cairo University"
+}

@@ -1,0 +1,217 @@
+.blogs,
+.news {
+    h1 {
+        color: #fff;
+        text-transform: uppercase;
+        margin-top: 0;
+        margin-bottom: 100px;
+        font-size: 85px;
+        text-align: center;
+        font-weight: 400;
+
+        @media (max-width: 1600px) {
+            font-size: 50px;
+            margin-bottom: 50px;
+        }
+
+        @media (max-width: 767.98px) {
+            font-size: 30px;
+        }
+    }
+
+
+
+    &__list {
+        position: relative;
+        padding-inline: 272px;
+        padding-bottom: 50px;
+
+
+
+        @media (max-width:1600px) {
+            padding-inline: 100px;
+        }
+
+        @media (max-width:1200px) {
+            padding-inline: 30px;
+        }
+
+        >h2 {
+            margin-bottom: 100px;
+            font-size: 45px;
+            color: #fff;
+            font-weight: 400;
+
+            @media (max-width: 1200px) {
+                font-size: 30px;
+                margin-bottom: 50px;
+            }
+        }
+
+        >img {
+            position: absolute;
+
+            &:first-of-type {
+                top: 30%;
+                left: 0;
+                opacity: 0.5;
+
+                html:lang(ar) & {
+                    left: unset;
+                    right: 0;
+                    transform: scaleX(-1);
+                }
+
+                @media (max-width:1600px) {
+                    width: 700px;
+                }
+
+                @media (max-width:1200px) {
+                    height: 300px
+                }
+            }
+
+            &:nth-of-type(2) {
+                bottom: 20%;
+                right: 0;
+
+
+                html:lang(ar) & {
+                    right: unset;
+                    left: 0;
+                    transform: scaleX(-1);
+                }
+
+                @media (max-width:1600px) {
+                    width: 150px;
+                }
+            }
+
+            &:last-of-type {
+                left: 0;
+                bottom: -210px;
+
+                @media (max-width:1200px) {
+                    height: 300px
+                }
+
+                html:lang(ar) & {
+                    left: unset;
+                    right: 0;
+                    transform: scaleX(-1);
+                }
+            }
+        }
+
+        >div {
+            >div {
+                &:nth-of-type(even) {
+                    margin-inline-start: auto;
+                    margin-block: 85px;
+
+                    @media (max-width:1600px) {
+                        margin-block: 30px;
+                    }
+                }
+            }
+        }
+    }
+
+    .news__list__item {
+        position: relative;
+        z-index: 5;
+
+
+        * {
+            html:lang(ar) & {
+                text-align: right;
+            }
+        }
+
+        >div {
+            align-items: center;
+            // gap: 50px !important;
+
+            @media (max-width:991.98px) {
+                flex-direction: column;
+                padding-bottom: 100px !important;
+                text-align: center;
+            }
+
+            >p {
+                :first-of-type {
+                    // display: none;
+                }
+            }
+        }
+
+
+
+        iframe {
+            min-width: 40%;
+            width: 40%;
+            border-radius: 25px;
+            margin-inline-end: 30px;
+
+            @media (max-width:767.98px) {
+                min-width: 40%;
+                width: 90%;
+                margin: 0;
+            }
+        }
+
+        p {
+            font-size: 27px;
+            line-height: 45px;
+            max-width: 700px;
+
+            @media (max-width:991.98px) {
+                text-align: center !important;
+                margin: 0;
+            }
+        }
+
+        .news__date {
+            position: absolute;
+            bottom: 25px;
+            left: 44%;
+            width: fit-content;
+            font-family: "Roboto", sans-serif !important;
+
+            html:lang(ar) & {
+                left: unset;
+                right: 44%;
+            }
+
+            @media (max-width:991.98px) {
+                bottom: 50px;
+                left: 0 !important;
+                right: 0 !important;
+                margin: auto;
+                text-align: center !important;
+            }
+        }
+    }
+}
+
+.pagination {
+    margin-top: 50px;
+    column-gap: 20px;
+
+    span {
+        padding: 15px;
+        text-decoration: none;
+        color: #fff;
+        font-size: 14px;
+
+        &.active {
+            background-color: #CB2F5C;
+            
+        }
+
+        &:not(.active) {
+            opacity: 0.5;
+            cursor: pointer;
+        }
+    }
+}

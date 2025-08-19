@@ -1,0 +1,117 @@
+.blogs,
+.news {
+    h1 {
+        color: #fff;
+        text-transform: uppercase;
+        margin-top: 0;
+        margin-bottom: 30px;
+        font-size: 50px;
+        text-align: center;
+        font-weight: 700;
+
+        @media (max-width: 1200px) {
+            margin-bottom: 10px;
+        }
+
+        @media (max-width: 767.98px) {
+            font-size: 30px;
+        }
+    }
+
+    &__list {
+        position: relative;
+        padding-inline: 272px;
+        padding-bottom: 50px;
+
+        @media (max-width:1600px) {
+            padding-inline: 100px;
+        }
+
+        @media (max-width:1200px) {
+            padding-inline: 30px;
+        }
+
+        >h2 {
+            margin-bottom: 100px;
+            font-size: 45px;
+            color: #fff;
+
+            @media (max-width: 1200px) {
+                font-size: 30px;
+                margin-bottom: 50px;
+            }
+        }
+
+        >img {
+            position: absolute;
+
+            &:first-of-type {
+                top: 30%;
+                left: 0;
+                opacity: 0.5;
+
+                html:lang(ar) & {
+                    left: unset;
+                    right: 0;
+                    transform: scaleX(-1);
+                }
+
+                @media (max-width:1600px) {
+                    width: 700px;
+                }
+
+                @media (max-width:1200px) {
+                    height: 300px
+                }
+            }
+
+            &:nth-of-type(2) {
+                bottom: 20%;
+                right: 0;
+
+
+                html:lang(ar) & {
+                    right: unset;
+                    left: 0;
+                    transform: scaleX(-1);
+                }
+
+                @media (max-width:1600px) {
+                    width: 150px;
+                }
+            }
+
+            &:last-of-type {
+                left: 0;
+                bottom: -210px;
+
+                @media (max-width:1200px) {
+                    height: 300px
+                }
+
+                html:lang(ar) & {
+                    left: unset;
+                    right: 0;
+                    transform: scaleX(-1);
+                }
+            }
+        }
+
+        >div {
+            >div {
+                &:nth-child(even) {
+                    margin-inline-start: auto;
+                    margin-block: 85px;
+
+                    @media (max-width:1600px) {
+                        margin-block: 30px;
+                    }
+                }
+            }
+        }
+    }
+
+    .news__list__item {
+        align-items: center;
+    }
+}

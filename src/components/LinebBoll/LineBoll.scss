@@ -1,0 +1,27 @@
+.line-boll {
+    position: absolute;
+    top: 305px;
+    right: 125px;
+    width: 750px;
+    z-index: 1;
+
+    @media (max-width:1200px) {
+        display: none;
+    }
+
+    html:lang(ar) & {
+        right: unset;
+        left: 125px;
+        transform: scaleX(-1);
+    }
+
+    @media (max-width:1600px) {
+        width: 600px;
+        right: 80px;
+
+        html:lang(ar) & {
+            right: unset;
+            left: 80px;
+        }
+    }
+}

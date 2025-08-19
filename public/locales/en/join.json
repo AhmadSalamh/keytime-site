@@ -1,0 +1,31 @@
+{
+  "title": "Jobs ",
+  "OpenVacancies": "Open Vacancies",
+  "Position": "Position",
+  "Experience": "Experience",
+  "Apply": "Apply",
+  "showMore": "Show More",
+  "showLess": "Show Less",
+  "currentOpenings": "Current Vacancies",
+  "fullName": "Full Name",
+  "email": "E-mail",
+  "number": "Phone Number",
+  "specialty": "specialty",
+  "UploadAgain": "Upload Again",
+  "coverLetter": "Your Cover Letter",
+  "UPLOADRESUME": "Upload Resume",
+
+  "fullNameError": " Full Name Required",
+  "emailError": "Enter Valid Email",
+  "phoneNumberError": "Phone Number Required ",
+  "specialtyError": "Speciality Required ",
+  "resumeError": "ٌ Resume Required ",
+  "coverLetterError": "Cover Letter Required",
+
+  "Success": "Done With Success ",
+  "successfully": "Your Resume Sent Succefully",
+  "confirmButtonText": "Send",
+
+  "Error": "Wrong!",
+  "Failed": "Failed Please Try Again"
+}

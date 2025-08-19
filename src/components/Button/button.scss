@@ -1,0 +1,21 @@
+.global-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 187px;
+  height: 50px;
+  color: #fff;
+  background-color: #BA2551;
+  text-decoration: none;
+  border: 1px solid transparent;
+  transition: all 0.3s ease-in-out;
+  font-weight: bold;
+  text-transform: uppercase;
+  border-radius: 12px;
+  letter-spacing: 2px;
+
+  &:hover {
+    background-color: transparent;
+    border: 1px solid #BA2551;
+  }
+}

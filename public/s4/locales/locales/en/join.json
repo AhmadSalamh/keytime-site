@@ -1,0 +1,32 @@
+{
+  "title": "Join Us ",
+  "desc": "Our team consists of skilled engineers and technicians, experienced designers, customer service specialists, and marketing professionals. Committed to serving you, we strive to craft services and products specifically tailored to companies in various sectors. Read our current job postings below and join us!",
+  "OpenVacancies": "Open Vacancies",
+  "Position": "Position",
+  "Experience": "Experience",
+  "Apply": "Apply",
+  "showMore": "Show More",
+  "showLess": "Show Less",
+  "currentOpenings": "Current Vacancies",
+  "fullName": "Full Name",
+  "email": "E-mail",
+  "number": "Phone Number",
+  "specialty": "specialty",
+  "UploadAgain": "Upload Again",
+  "coverLetter": "Your Cover Letter",
+  "UPLOADRESUME": "Upload Resume",
+
+  "fullNameError": " Full Name Required",
+  "emailError": "Enter Valid Email",
+  "phoneNumberError": "Phone Number Required ",
+  "specialtyError": "Speciality Required ",
+  "resumeError": "ٌ Resume Required ",
+  "coverLetterError": "Cover Letter Required",
+
+  "Success": "Done With Success ",
+  "successfully": "Your Resume Sent Succefully",
+  "confirmButtonText": "Send",
+
+  "Error": "Wrong!",
+  "Failed": "Failed Please Try Again"
+}

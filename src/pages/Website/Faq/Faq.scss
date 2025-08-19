@@ -1,0 +1,140 @@
+.faq {
+
+
+
+    h3 {
+        margin-bottom: 85px;
+        font-size: 85px;
+        max-width: 932px;
+        letter-spacing: 10.2px;
+        color: #fff;
+        text-transform: uppercase;
+        text-align: center;
+        margin-inline: auto;
+        font-weight: 400;
+
+        html:lang(ar) & {
+            letter-spacing: 0;
+        }
+
+        @media (max-width:1600px) {
+            font-size: 65px;
+        }
+
+        @media (max-width:1200px) {
+            font-size: 50px;
+            margin-bottom: 40px;
+        }
+
+        @media (max-width:767.98px) {
+            font-size: 30px;
+        }
+
+    }
+
+    .faq-content {
+        margin-inline: 150px 125px;
+        margin-bottom: 100px;
+
+        @media (max-width:1600px) {
+            margin-inline: 90px
+        }
+
+        @media (max-width:1200px) {
+            margin-inline: 30px
+        }
+    }
+
+    .accordion {
+        display: flex;
+        flex-direction: column;
+        row-gap: 20px;
+
+        html:lang(ar) & {
+            * {
+                text-align: right;
+            }
+        }
+    }
+
+    .accordion-item {
+        padding-block: 56px;
+        padding-inline: 110px 85px;
+        border-radius: 56px !important;
+
+        @media (max-width:1600px) {
+            padding-block: 30px;
+            padding-inline: 40px;
+        }
+
+        @media (max-width:992px) {
+            padding-inline: 15px;
+            border-radius: 20px !important;
+        }
+
+        &:has(.show) {
+            background-color: #229292 !important;
+            border: 0;
+
+            * {
+                color: #ffff;
+            }
+
+            h2 {
+                button {
+                    font-weight: 700;
+                    // font-size: 47px;
+                }
+            }
+        }
+
+        button {
+            padding: 0;
+            font-size: 35px;
+            color: #13282c7a;
+
+            &::after {
+
+                html:lang(ar) & {
+                    margin-left: unset;
+                    margin-right: auto;
+                }
+            }
+
+            @media (max-width:992px) {
+                font-size: 22px;
+            }
+
+            &:focus {
+                box-shadow: none;
+
+            }
+
+            &::after {
+                border: unset;
+            }
+
+            &:not(.collapsed) {
+                background-color: transparent;
+                box-shadow: unset;
+
+                &::after {
+                    transform: rotate(180deg);
+                }
+            }
+
+            &.collapsed::after {
+                background-image: url('../../../../src/assets/images/faq/Arrow.svg');
+            }
+        }
+
+        .accordion-body {
+            margin-top: 25px;
+            padding: 0;
+            font-size: 30px;
+
+
+        }
+
+    }
+}

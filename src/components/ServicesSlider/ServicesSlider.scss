@@ -1,0 +1,269 @@
+.ServicesSlider {
+    margin-top: 150px;
+    padding-bottom: 100px;
+
+    @media (max-width:1600px) {
+        padding-bottom: 0;
+    }
+
+    @media (max-width:767.98px) {
+        margin-top: 60px;
+        padding-top: 20px;
+    }
+
+    .services-title {
+        margin-bottom: 50px;
+        font-size: 210px;
+        color: #fff;
+        text-align: center;
+        font-weight: bold;
+        text-transform: uppercase;
+        text-align: center;
+        letter-spacing: 20px;
+        filter: drop-shadow(5px 6px 10px #229292);
+        opacity: 40%;
+
+        @media (max-width: 1600px) {
+            font-size: 150px;
+        }
+
+        @media (max-width:1200px) {
+            font-size: 100px;
+        }
+
+        @media (max-width: 767.98px) {
+            font-size: 50px;
+        }
+
+        @media (max-width:575.98px) {
+            font-size: 30px;
+        }
+    }
+
+    .mySlider {
+        margin-bottom: 50px;
+
+        >.row {
+            @media (max-width:992px) {
+                flex-wrap: nowrap;
+                overflow-x: auto;
+
+                &::-webkit-scrollbar {
+                    opacity: 0;
+                }
+            }
+
+            >div {
+                @media (max-width:992px) {
+                    flex-basis: 270px;
+                    padding-block: 10px;
+
+                }
+
+                a {
+                    direction: ltr;
+                    align-items: center;
+                    justify-content: center;
+                    text-align: center;
+                    display: flex;
+                    flex-direction: column;
+                    position: relative;
+                    row-gap: 5px;
+                    height: 270px;
+                    border-radius: 20px;
+                    text-decoration: none;
+
+                    @media (max-width:992px) {
+                        overflow: hidden;
+                        height: 220px;
+
+                    }
+
+                    &:hover {
+                        .boll {
+                            opacity: 1;
+                            animation-play-state: running;
+
+                        }
+                    }
+
+                    .boll {
+                        width: 20px;
+                        height: 20px;
+                        position: absolute;
+                        top: 0;
+                        left: 0;
+                        animation: moveBall 15s infinite;
+                        animation-play-state: paused;
+                        z-index: 5;
+                        opacity: 0;
+
+                        html:lang(ar) & {
+                            // left: unset;
+                            // right: 0;
+                            // animation: moveBallAr 15s infinite;
+
+                        }
+
+                        svg {
+                            transform: translate(75px, -88px);
+                        }
+
+
+                    }
+
+                    img {
+                        width: 80px;
+                        object-fit: contain;
+
+                        @media (max-width:992px) {
+                            width: 50px;
+                            height: 50px;
+                        }
+                    }
+
+                    p {
+                        margin-block: 25px 13px;
+                        font-size: 28px;
+                        // opacity: 0.8;
+                        padding-inline: 7px;
+                        text-transform: uppercase;
+
+                        @media (max-width:1600px) {
+                            font-size: 22px;
+                        }
+
+                        @media (max-width:991.98px) {
+                            font-size: 18px;
+                        }
+
+                        html:lang(ar) & {
+                            font-size: 21px;
+                        }
+                    }
+                }
+
+
+            }
+        }
+
+    }
+
+    #slider-1,
+    #slider-2 {
+        .row {
+            >div {
+                a {
+                    box-shadow: inset 5px 5px 20px #F8EDED29, 3px 3px 20px #FFFFFF29;
+                    border: 1px solid #FFFFFF;
+                }
+            }
+        }
+    }
+
+    #slider-2 {
+        .row {
+            >div {
+                a {
+                    background: transparent linear-gradient(180deg, #B7345A 0%, #5C1A2D 100%) 0% 0% no-repeat padding-box;
+
+                }
+            }
+        }
+    }
+
+    section {
+
+        &:first-of-type {
+            margin-top: 100px;
+            margin-inline-start: 300px;
+
+            @media (max-width:1600px) {
+                margin-inline-start: 120px;
+            }
+
+            @media (max-width:1200px) {
+                margin-top: 0;
+                margin-inline-start: 30px;
+                flex-direction: column-reverse;
+            }
+
+            @media (max-width:991.98px) {
+                margin-inline-start: 0;
+            }
+
+        }
+
+        &:last-of-type {
+            margin-inline-end: 300px;
+
+            @media (max-width:1600px) {
+                margin-inline-end: 120px;
+            }
+
+            @media (max-width:1200px) {
+                margin-inline-end: 30px;
+                flex-direction: column;
+            }
+
+            @media (max-width:991.98px) {
+                margin-inline-end: 0;
+            }
+
+        }
+    }
+}
+
+@keyframes moveBall {
+    0% {
+        top: 0;
+        left: -120px;
+    }
+
+    25% {
+        top: 0;
+        left: calc(100% - 152px);
+    }
+
+    50% {
+        top: calc(100% - 1px);
+        left: calc(100% - 152px);
+    }
+
+    75% {
+        top: calc(100% - 1px);
+        left: -152px;
+    }
+
+    100% {
+        top: 0;
+        left: -152px;
+    }
+}
+
+@keyframes moveBallAr {
+    0% {
+        top: 0;
+        right: -120px;
+    }
+
+    25% {
+        top: 0;
+        right: calc(100% - 152px);
+    }
+
+    50% {
+        top: calc(100% - 1px);
+        right: calc(100% - 152px);
+    }
+
+    75% {
+        top: calc(100% - 1px);
+        right: -152px;
+    }
+
+    100% {
+        top: 0;
+        right: -152px;
+    }
+}

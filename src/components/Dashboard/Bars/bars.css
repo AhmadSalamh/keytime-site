@@ -1,0 +1,33 @@
+.top-bar {
+  width: 100%;
+  box-shadow: 0 0 4px 0 rgba(0, 0, 0, 0.2);
+  padding: 0 20px;
+  background-color: white;
+}
+.side-bar {
+  background-color: #1c2434;
+  height: 100vh;
+  box-shadow: 0 0 2px 1px rgba(0, 0, 0, 0.1);
+  z-index: 4;
+}
+.side-bar-link,
+.side-bar-link p {
+  color: white !important;
+  font-size: 18px;
+  transition: 0.3s;
+  margin: 8px;
+  border-radius: 5px;
+}
+.side-bar .active {
+  background-color: #333a48;
+  color: white !important;
+}
+.side-bar .active:hover {
+  color: white;
+}
+.side-bar-link:hover {
+  color: rgba(0, 0, 0, 0.884);
+}
+a {
+  text-decoration: none;
+}

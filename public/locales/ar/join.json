@@ -1,0 +1,31 @@
+{
+  "title": "الوظائف",
+  "OpenVacancies": "الوظائف الشاغرة المفتوحة",
+  "Position": "المنصب",
+  "Experience": "الخبرة",
+  "Apply": "قدّم الآن",
+  "showMore": "عرض المزيد",
+  "showLess": "عرض أقل",
+  "currentOpenings": "الوظائف الحالية",
+  "fullName": "أدخل اسمك الكامل",
+  "email": "أدخل البريد الإلكتروني",
+  "number": "أدخل رقم الهاتف",
+  "specialty": "أدخل تخصصك",
+  "UploadAgain": "تحميل مرة أخرى",
+  "coverLetter": "اكتب الخطاب التعريفى",
+  "UPLOADRESUME": "تحميل السيرة الذاتية ",
+
+  "fullNameError": " يرجى إدخال اسمك الكامل.",
+  "emailError": "يرجى إدخال عنوان بريد إلكتروني صحيح.",
+  "phoneNumberError": "يرجى إدخال رقم هاتفك. ",
+  "specialtyError": "يرجى إدخال تخصصك. ",
+  "resumeError": "يرجى تحميل سيرتك الذاتية. ",
+  "coverLetterError": "يرجى إدخال الخطاب التعريفى.",
+
+  "Success": "تم بنجاح!",
+  "successfully": "تم تقديم طلبك للوظيفة بنجاح.",
+  "confirmButtonText": "موافق",
+
+  "Error": "خطأ!",
+  "Failed": "فشل في تقديم النموذج. يرجى المحاولة مرة أخرى."
+}

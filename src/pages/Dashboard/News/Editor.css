@@ -1,0 +1,12 @@
+.react-quill p {
+  color: inherit !important;
+}
+
+.border-danger {
+  border: 1px solid rgb(250, 81, 81) !important;
+}
+
+.ql-video {
+  width: 100%;
+  height: 500px;
+}

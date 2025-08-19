@@ -1,0 +1,106 @@
+font-face {
+  font-family: 'Cairo';
+  src: url('./assets/fonts/Cairo-Regular.woff2') format('woff'),
+    url('./assets/fonts/Cairo-Regular.woff2') format('woff2');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+* {
+  html:lang(ar) & {
+    letter-spacing: 0 !important;
+  }
+}
+
+body,
+a {
+  font-family: "Roboto", sans-serif !important;
+  color: #fff;
+
+  html:lang(ar) & {
+    font-family: 'Cairo' !important;
+    direction: rtl;
+  }
+}
+
+p {
+  color: #fff;
+}
+
+.myApp {
+  background: url("assets/images/home/Bg.png");
+  background-size: cover;
+  overflow: hidden;
+  min-height: 100vh;
+  // background-position: center;
+
+  @media (max-width:575.98px) {
+    background-image: url("assets/images/home/bg-mobile.png");
+
+  }
+}
+
+.innerPage {
+  background-image: url("assets/images/home/FINALBCKG.png");
+  background-size: cover;
+
+
+}
+
+.wrapper {
+  overflow: hidden;
+
+  // background-color: #174143;
+  &__container {
+    // background-color: #21797A;
+  }
+}
+
+:root {
+  --border-radius-8: 58px;
+
+  @media (max-width: 768px) {
+    --border-radius-8: 30px;
+  }
+}
+
+#root {
+  .container {
+    max-width: 1920px;
+    padding-left: 120px;
+    padding-right: 70px;
+
+    @media (min-width: 1600px) {
+      padding-left: 242px;
+      padding-right: 186px;
+    }
+
+    @media (max-width: 1200px) {
+      padding-left: 30px;
+      padding-right: 30px;
+    }
+  }
+
+  .container-fluid {
+    padding-left: 84px !important;
+    padding-right: 84px !important;
+    max-width: 1920px;
+
+    @media (max-width: 1200px) {
+      padding-left: 30px !important;
+      padding-right: 30px !important;
+    }
+  }
+}
+
+
+.swiper {
+  direction: ltr;
+}
+
+.social-links {
+  p {
+    font-family: "Roboto", sans-serif !important;
+  }
+}

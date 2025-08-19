@@ -1,0 +1,144 @@
+.integration {
+    min-height: 100vh;
+    overflow: hidden;
+    position: relative;
+
+    header {
+        margin-bottom: 0;
+
+        p {
+            width: 50%;
+            margin-inline: auto;
+
+            @media (max-width: 1200px) {
+                width: 90%;
+            }
+        }
+    }
+
+    &__content {
+        position: relative;
+        padding-bottom: 90px;
+        padding-inline: 260px 215px;
+        color: #fff;
+
+        @media (max-width: 1600px) {
+            padding-inline: 150px 150px;
+        }
+
+        @media (max-width: 1200px) {
+            padding-top: 0;
+            padding-bottom: 50px;
+            padding-inline: 30px;
+        }
+
+        .why-work {
+            margin-top: 109px;
+
+            @media (max-width:1200px) {
+                margin-top: 50px;
+            }
+
+            .container {
+                padding: 0 !important;
+            }
+        }
+
+        h1 {
+
+            margin-top: 107px;
+            font-size: 45px;
+            margin-bottom: 70px;
+
+            @media (max-width:1200px) {
+                margin-top: 50px;
+                margin-bottom: 20px;
+                font-size: 30px;
+            }
+        }
+
+        >div {
+            max-width: 90%;
+
+            @media (max-width:1200px) {
+                max-width: 100%;
+            }
+        }
+
+        article {
+            position: relative;
+            z-index: 1;
+        }
+    }
+
+    >img {
+        position: absolute;
+
+        @media (max-width:1200px) {
+            display: none;
+        }
+
+        &:first-of-type {
+            bottom: 0;
+            left: 0;
+
+
+        }
+
+        &:last-of-type {
+            top: 60%;
+            right: 0;
+
+            @media (max-width:1600px) {
+                height: 500px;
+            }
+        }
+    }
+
+    .integration__logos {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 31px 2%;
+        margin-top: 110px;
+        margin-bottom: 100px;
+
+        @media (max-width:1200px) {
+            margin-top: 50px;
+            margin-bottom: 20px;
+        }
+
+        div {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background-color: #fff;
+            flex: 1 0 16%;
+            height: 208px;
+            border-radius: 20px;
+            max-width: 196px;
+
+            @media (max-width:991.98px) {
+                max-width: 100%;
+                flex: 1 0 31%;
+            }
+
+            @media (max-width:575.98px) {
+                max-width: 100%;
+                flex: 1 0 48%;
+                max-width: 48%;
+
+                img {
+                    width: 80%;
+                }
+            }
+        }
+    }
+
+    p {
+        font-size: 30px;
+
+        @media (max-width: 1200px) {
+            font-size: 18px;
+        }
+    }
+}

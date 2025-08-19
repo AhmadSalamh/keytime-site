@@ -1,0 +1,56 @@
+<svg id="Voip" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="70.946" height="89.027" viewBox="0 0 70.946 89.027">
+  <defs>
+    <linearGradient id="linear-gradient" x1="0.417" y1="0.071" x2="0.309" y2="1.162" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#af3156"/>
+      <stop offset="1" stop-color="#fff"/>
+    </linearGradient>
+    <clipPath id="clip-path">
+      <path id="Path_5179" data-name="Path 5179" d="M17.287,40.329V31.1H46.459v9.232a14.586,14.586,0,0,1-29.173,0m0-22.1a14.586,14.586,0,1,1,29.173,0v9.234H17.287ZM31.873,0A18.245,18.245,0,0,0,13.648,18.225v22.1a18.225,18.225,0,1,0,36.45,0v-22.1A18.245,18.245,0,0,0,31.873,0Z" transform="translate(-13.648)" fill="url(#linear-gradient)"/>
+    </clipPath>
+    <clipPath id="clip-path-2">
+      <path id="Path_5180" data-name="Path 5180" d="M25.087,73.989H41.525a4.775,4.775,0,0,1,4.406,2.948H20.681a4.774,4.774,0,0,1,4.406-2.948M36.159,55.615V70.35H30.453V55.615a24.107,24.107,0,0,0,2.853.186,23.836,23.836,0,0,0,2.853-.186M53.592,31.876a20.286,20.286,0,1,1-40.573,0,1.819,1.819,0,0,0-3.639,0A23.948,23.948,0,0,0,26.814,54.883V70.35H25.087a8.418,8.418,0,0,0-8.2,6.587H10.371a1.819,1.819,0,1,0,0,3.639H56.24a1.819,1.819,0,1,0,0-3.639H49.727a8.416,8.416,0,0,0-8.2-6.587H39.8V54.883A23.95,23.95,0,0,0,57.231,31.876a1.819,1.819,0,0,0-3.639,0" transform="translate(-8.552 -30.057)" fill="url(#linear-gradient)"/>
+    </clipPath>
+    <clipPath id="clip-path-3">
+      <path id="Path_5181" data-name="Path 5181" d="M7.614,12.646a9.683,9.683,0,0,0-.074,12.182,1.82,1.82,0,1,0,2.907-2.191,6,6,0,0,1-.064-7.628,1.82,1.82,0,0,0-2.769-2.363" transform="translate(-5.415 -12.013)" fill="url(#linear-gradient)"/>
+    </clipPath>
+    <clipPath id="clip-path-4">
+      <path id="Path_5182" data-name="Path 5182" d="M3.853,9.006c-.087.1-8.575,10.224-.074,21.509a1.82,1.82,0,1,0,2.907-2.191,13.473,13.473,0,0,1-.069-16.951A1.819,1.819,0,0,0,3.853,9.006" transform="translate(0 -8.371)" fill="url(#linear-gradient)"/>
+    </clipPath>
+    <clipPath id="clip-path-5">
+      <path id="Path_5183" data-name="Path 5183" d="M46.4,12.448a1.824,1.824,0,0,0-.218,2.559,6,6,0,0,1-.067,7.629,1.821,1.821,0,0,0,2.908,2.191,9.685,9.685,0,0,0-.073-12.182,1.814,1.814,0,0,0-2.551-.2" transform="translate(-45.747 -12.015)" fill="url(#linear-gradient)"/>
+    </clipPath>
+    <clipPath id="clip-path-6">
+      <path id="Path_5184" data-name="Path 5184" d="M50.512,8.81a1.822,1.822,0,0,0-.206,2.562,13.473,13.473,0,0,1-.069,16.951,1.82,1.82,0,0,0,.36,2.548,1.8,1.8,0,0,0,1.093.366,1.82,1.82,0,0,0,1.455-.724A17.314,17.314,0,0,0,56.923,20.07v-.237A18.441,18.441,0,0,0,53.07,9.006a1.815,1.815,0,0,0-2.559-.2" transform="translate(-49.871 -8.373)" fill="url(#linear-gradient)"/>
+    </clipPath>
+  </defs>
+  <g id="Group_12691" data-name="Group 12691" transform="translate(17.486)">
+    <g id="Group_12690" data-name="Group 12690" clip-path="url(#clip-path)">
+      <rect id="Rectangle_5213" data-name="Rectangle 5213" width="61.214" height="68.957" transform="matrix(0.86, -0.51, 0.51, 0.86, -25.686, 15.227)" fill="url(#linear-gradient)"/>
+    </g>
+  </g>
+  <g id="Group_12693" data-name="Group 12693" transform="translate(10.957 38.509)">
+    <g id="Group_12692" data-name="Group 12692" clip-path="url(#clip-path-2)">
+      <rect id="Rectangle_5214" data-name="Rectangle 5214" width="68.348" height="68.702" transform="matrix(0.86, -0.51, 0.51, 0.86, -22.16, 13.137)" fill="url(#linear-gradient)"/>
+    </g>
+  </g>
+  <g id="Group_12695" data-name="Group 12695" transform="translate(6.937 15.391)">
+    <g id="Group_12694" data-name="Group 12694" clip-path="url(#clip-path-3)">
+      <rect id="Rectangle_5215" data-name="Rectangle 5215" width="13.229" height="15.395" transform="translate(-7.655 3.521) rotate(-30.66)" fill="url(#linear-gradient)"/>
+    </g>
+  </g>
+  <g id="Group_12697" data-name="Group 12697" transform="translate(0 10.725)">
+    <g id="Group_12696" data-name="Group 12696" clip-path="url(#clip-path-4)">
+      <rect id="Rectangle_5216" data-name="Rectangle 5216" width="21.995" height="25.797" transform="matrix(0.86, -0.51, 0.51, 0.86, -14.754, 5.947)" fill="url(#linear-gradient)"/>
+    </g>
+  </g>
+  <g id="Group_12699" data-name="Group 12699" transform="translate(58.611 15.393)">
+    <g id="Group_12698" data-name="Group 12698" clip-path="url(#clip-path-5)">
+      <rect id="Rectangle_5217" data-name="Rectangle 5217" width="13.225" height="15.392" transform="translate(-6.175 3.52) rotate(-30.66)" fill="url(#linear-gradient)"/>
+    </g>
+  </g>
+  <g id="Group_12701" data-name="Group 12701" transform="translate(63.894 10.727)">
+    <g id="Group_12700" data-name="Group 12700" clip-path="url(#clip-path-6)">
+      <rect id="Rectangle_5218" data-name="Rectangle 5218" width="17.954" height="23.4" transform="matrix(0.86, -0.51, 0.51, 0.86, -10.268, 5.946)" fill="url(#linear-gradient)"/>
+    </g>
+  </g>
+</svg>
